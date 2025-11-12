@@ -15,14 +15,14 @@ type ToastProps = {
     closable?: boolean;
 };
 
-export function Toast({
+export const Toast = ({
     message,
     show,
     onClose,
     duration = 3000,
     type = 'info',
     closable = true,
-}: ToastProps) {
+}: ToastProps) => {
     useEffect(() => {
         if (!show) return;
         const timer = setTimeout(onClose, duration);
@@ -69,4 +69,4 @@ export function Toast({
             )}
         </AnimatePresence>
     );
-}
+};
